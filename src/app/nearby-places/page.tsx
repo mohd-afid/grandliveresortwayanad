@@ -42,8 +42,8 @@ export default function NearbyPlacesPage() {
       <PageBreadcrumb
         title="Nearby Places"
         subtitle="Explore Wayanad’s celebrated dams, waterfalls, and mountain viewpoints just a short scenic drive from GrandLivet Resort."
-        bannerImage="/images/villa/view.jpeg"
-        bannerAlt="Scenic Wayanad hills near GrandLivet Resort"
+        bannerImage="/images/nearby/banasura-sagar-dam.jpg"
+        bannerAlt="Banasura Sagar Dam and Wayanad hills near GrandLivet Resort"
       />
 
       {/* Attractions Grid (#161616) */}

@@ -317,8 +317,8 @@ export const NEARBY_PLACES: NearbyPlace[] = [
     description:
       "Explore India’s largest earthen dam surrounded by mist-draped Western Ghats peaks. Enjoy speed boating, pedal boating, and scenic reservoir walks just a short drive from GrandLivet Resort.",
     mapsUrl: "https://maps.app.goo.gl/4irnvcdTNNWwZyWL9?g_st=iw",
-    image: "/images/villa/view.jpeg",
-    imageAlt: "Scenic Wayanad hills near Banasura Sagar Dam and GrandLivet Resort",
+    image: "/images/nearby/banasura-sagar-dam.jpg",
+    imageAlt: "Banasura Sagar Dam reservoir and mountain islands in Wayanad",
     isFeaturedFromProject: true,
   },
   {
@@ -330,8 +330,8 @@ export const NEARBY_PLACES: NearbyPlace[] = [
     description:
       "A breathtaking cascade tucked into lush forest slopes near Banasura hills. Ideal for morning nature walks, photography, and refreshing mountain air—especially vibrant during and after the monsoon.",
     mapsUrl: "https://maps.app.goo.gl/UficgArGQvZWfT6m9?g_st=iw",
-    image: "/images/suite/view.jpeg",
-    imageAlt: "Misty mountain landscape near Banasuramala Meenmutty Waterfalls",
+    image: "/images/nearby/banasuramala-meenmutty-waterfalls.jpg",
+    imageAlt: "Meenmutty Waterfalls cascading down rocky cliffs in Wayanad",
     isFeaturedFromProject: true,
   },
   {
@@ -343,8 +343,8 @@ export const NEARBY_PLACES: NearbyPlace[] = [
     description:
       "One of Wayanad’s serene freshwater lakes offering kayaking, zip-lining, bamboo rafting, and peaceful lakeside trails—located minutes away from the resort along Dam Road.",
     mapsUrl: "https://maps.google.com/maps?q=Karlad+Lake+Wayanad+Kerala",
-    image: "/images/common/view.jpeg",
-    imageAlt: "Lush Wayanad greenery surrounding Karlad Lake",
+    image: "/images/nearby/karlad-lake.jpg",
+    imageAlt: "Karlad Lake surrounded by lush Wayanad greenery",
   },
   {
     id: "pookode-lake",
@@ -355,8 +355,8 @@ export const NEARBY_PLACES: NearbyPlace[] = [
     description:
       "A picturesque natural freshwater lake nestled inside evergreen forestland near Vythiri, featuring shaded walking paths, boating, and cool highland weather throughout the day.",
     mapsUrl: "https://maps.google.com/maps?q=Pookode+Lake+Vythiri+Wayanad",
-    image: "/images/common/interior2.jpeg",
-    imageAlt: "Serene stay overlooking Wayanad valleys near Pookode Lake",
+    image: "/images/nearby/pookode-lake.jpg",
+    imageAlt: "Pedal boats and forested hills at Pookode Lake in Vythiri, Wayanad",
   },
   {
     id: "lakkidi-view-point",
@@ -367,8 +367,8 @@ export const NEARBY_PLACES: NearbyPlace[] = [
     description:
       "Known as the gateway to Wayanad, Lakkidi View Point offers dramatic cliffside panoramas over the winding Thamarassery ghat road, mist-filled valleys, and golden sunsets.",
     mapsUrl: "https://maps.google.com/maps?q=Lakkidi+View+Point+Wayanad",
-    image: "/images/villa/suit.jpeg",
-    imageAlt: "Wayanad highland vista near Lakkidi View Point",
+    image: "/images/nearby/lakkidi-view-point.jpg",
+    imageAlt: "Misty valley and winding ghat road seen from Lakkidi View Point, Wayanad",
   },
 ];
 

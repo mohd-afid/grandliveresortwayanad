@@ -1,26 +1,222 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --hh-bg-dark: #161616;
+  --hh-bg-darker: #151515;
+  --hh-bg-card: #232323;
+  --hh-bg-card-alt: #1e1e1e;
+  --hh-bg-card-muted: #292929;
+  --hh-bg-contact: #1d1d1d;
+  --hh-bg-sage-light: #f3f8f1;
+  --hh-sage: #52614e;
+  --hh-sage-hover: #6d7c6a;
+  --hh-sage-deep: #404b3d;
+  --hh-sage-mint: #d5e5d1;
+  --hh-text-dark: #161616;
+  --hh-text-body: #616161;
+  --hh-text-muted-light: rgba(255, 255, 255, 0.69);
+  --hh-border-subtle: rgba(255, 255, 255, 0.12);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--hh-bg-dark);
+    color: #ffffff;
+    font-family: var(--font-open-sans), "Open Sans", sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-playfair), "Playfair Display", serif;
+    line-height: 1.2;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.font-serif-display {
+  font-family: var(--font-playfair), "Playfair Display", serif;
+}
+
+.font-sans-body {
+  font-family: var(--font-open-sans), "Open Sans", sans-serif;
+}
+
+/* HotelHub signature sweeping button */
+.hh-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  z-index: 1;
+  overflow: hidden;
+  background-color: var(--hh-sage-hover);
+  color: #ffffff;
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 14px 30px;
+  border: 1px solid var(--hh-sage-hover);
+  transition: color 0.45s ease, border-color 0.45s ease;
+  cursor: pointer;
+}
+
+.hh-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 0%;
+  background-color: #ffffff;
+  z-index: -1;
+  transition: width 0.45s ease;
+}
+
+.hh-btn:hover {
+  color: var(--hh-sage);
+  border-color: #ffffff;
+}
+
+.hh-btn:hover::before {
+  width: 100%;
+}
+
+.hh-btn-outline {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  z-index: 1;
+  overflow: hidden;
+  background-color: transparent;
+  color: #ffffff;
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 13px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  transition: color 0.45s ease, border-color 0.45s ease;
+  cursor: pointer;
+}
+
+.hh-btn-outline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 0%;
+  background-color: #ffffff;
+  z-index: -1;
+  transition: width 0.45s ease;
+}
+
+.hh-btn-outline:hover {
+  color: var(--hh-sage);
+  border-color: #ffffff;
+}
+
+.hh-btn-outline:hover::before {
+  width: 100%;
+}
+
+/* Header dropdown */
+.hh-nav-dropdown {
+  position: relative;
+}
+
+.hh-nav-submenu {
+  position: absolute;
+  left: 0;
+  top: 120%;
+  min-width: 260px;
+  background-color: #ffffff;
+  border-top: 2px solid var(--hh-sage-hover);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 50;
+}
+
+.hh-nav-dropdown:hover .hh-nav-submenu,
+.hh-nav-dropdown:focus-within .hh-nav-submenu {
+  top: 100%;
+  opacity: 1;
+  visibility: visible;
+}
+
+.hh-nav-submenu a {
+  display: block;
+  padding: 12px 20px;
+  color: #211e3b;
+  font-family: var(--font-playfair), "Playfair Display", serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.hh-nav-submenu a:hover {
+  background-color: var(--hh-sage-hover);
+  color: #ffffff;
+}
+
+/* Room card overlay hover transition */
+.hh-room-card .hh-room-info {
+  background-color: #292929;
+  transition: background-color 0.4s ease;
+}
+
+.hh-room-card:hover .hh-room-info {
+  background-color: var(--hh-sage);
+}
+
+.hh-room-card img {
+  transition: transform 0.65s ease;
+}
+
+.hh-room-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Marquee animation matching HotelHub AnimationBar */
+@keyframes hh-marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.hh-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: hh-marquee-scroll 32s linear infinite;
+}
+
+.hh-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hh-marquee-track {
+    animation: none;
+  }
 }
